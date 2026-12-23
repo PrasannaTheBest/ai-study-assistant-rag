@@ -1,0 +1,10 @@
+# Render: New > Blueprint > choose this repo. Works without an API key.
+services:
+  - type: web
+    name: ai-study-assistant
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false

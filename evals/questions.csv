@@ -1,0 +1,33 @@
+question,source,heading
+What uniquely identifies a row in a table?,dbms.md,Keys
+How do two tables stay consistent with each other?,dbms.md,Keys
+Why do we split tables to reduce repeated data?,dbms.md,Normalization
+What is transitive dependency?,dbms.md,Normalization
+What happens to committed data after a crash?,dbms.md,ACID properties
+explain atomicity,dbms.md,ACID properties
+Why do indexes make inserts slower?,dbms.md,Indexing
+How many clustered indexes can a table have?,dbms.md,Indexing
+Which join keeps unmatched rows from the left table?,dbms.md,Joins
+How can I pair employees with managers?,dbms.md,Joins
+Difference between a process and a thread,operating-systems.md,Processes and threads
+Why is switching threads cheaper?,operating-systems.md,Processes and threads
+Which algorithm uses a fixed time slice?,operating-systems.md,CPU scheduling
+How do you prevent starvation?,operating-systems.md,CPU scheduling
+What are the four conditions for deadlock?,operating-systems.md,Deadlock
+What does the bankers algorithm do?,operating-systems.md,Deadlock
+What is a page fault?,operating-systems.md,Memory management
+When does a system start thrashing?,operating-systems.md,Memory management
+What is the difference between a mutex and a semaphore?,operating-systems.md,Synchronization
+Why does the result depend on thread timing?,operating-systems.md,Synchronization
+Why do games prefer UDP?,computer-networks.md,TCP and UDP
+Which protocol delivers data in order?,computer-networks.md,TCP and UDP
+What messages open a TCP connection?,computer-networks.md,TCP handshake
+How is a domain name turned into an address?,computer-networks.md,DNS
+What does a resolver do?,computer-networks.md,DNS
+How does a website prove its identity?,computer-networks.md,HTTP and HTTPS
+What does a 500 error mean?,computer-networks.md,HTTP and HTTPS
+How can many devices share one public address?,computer-networks.md,Addressing
+What is a subnet mask for?,computer-networks.md,Addressing
+waht is normalisaton,dbms.md,Normalization
+semaphor and mutx,operating-systems.md,Synchronization
+dedlock conditons,operating-systems.md,Deadlock
